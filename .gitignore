@@ -1,0 +1,23 @@
+# Study data are never committed: no patient-level file of any kind belongs in this repository.
+*.csv
+*.tsv
+*.txt
+!requirements.txt
+*.xlsx
+*.xls
+*.docx
+*.pdf
+*.png
+*.html
+*.md
+!README.md
+# Every output directory holds results derived from the data (some chart-level).
+results/
+analysis/results/
+analysis/tables/
+analysis/figures/
+analysis/figures_portal/
+analysis/logs/
+analysis/statlib_selftest.tsv
+__pycache__/
+.venv/
